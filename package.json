@@ -1,0 +1,17 @@
+{
+  "name": "devcollab",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev:client": "npm --workspace client run dev",
+    "dev:server": "npm --workspace server run dev",
+    "dev": "npm run dev:client",
+    "build:client": "npm --workspace client run build",
+    "build:server": "npm --workspace server run build",
+    "lint:client": "npm --workspace client run lint",
+    "lint:server": "npm --workspace server run lint"
+  }
+}
